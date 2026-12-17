@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700;800;900&display=swap');
+
+:root{
+  --bg:#12100E;
+  --surface:#1D1915;
+  --surface2:#29221C;
+  --amber:#FFB020;
+  --amber2:#FF8A00;
+  --cream:#FFF3D9;
+  --muted:#C9BFAE;
+  --line:#3A3128;
+  --red:#FF4D3D;
+  --green:#3ED598;
+  --on-accent:#000000;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--cream);font-family:'Archivo',system-ui,sans-serif}
+button{font-family:inherit}
+.font-display{font-family:'Archivo Black','Archivo',sans-serif;letter-spacing:-.02em}
+.no-scrollbar::-webkit-scrollbar{display:none}
+@keyframes pop{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes rise{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes timerAlert{0%,100%{background:var(--surface);border-color:var(--red)}50%{background:#3A1712;border-color:var(--red)}}
+.anim-pop{animation:pop .28s ease both}
+.anim-rise{animation:rise .35s ease both}
+.timer-danger{animation:timerAlert 1s infinite}
+.trainer-blob{
+  background: radial-gradient(circle at 30% 28%, #3AA8FF 0%, #2A8CFF 48%, #1666D8 100%);
+  border: 2px solid #0E4A9E;
+  box-shadow: 0 10px 24px rgba(22,104,216,.38), inset 0 -8px 14px rgba(8,48,110,.28);
+  will-change: transform;
+}
+.theme-byn .border{border-width:2px}
+.theme-byn .border-2{border-width:2px}
+.theme-byn .border-4{border-width:3px}
+.theme-byn .timer-danger{animation:none;background:#FFFFFF;border-color:#0A0A0A}
+.theme-byn .bg-black\/10{background-color:#F2F2F0}
+.theme-byn input{background-color:#FFFFFF}
+.trainer-eye{will-change: transform}
+.trainer-pupil{will-change: transform}
+.trainer-bubble{will-change: transform}
